@@ -1,0 +1,87 @@
+[
+  {
+    "id": "calibration_easy_01",
+    "instruction": "Complete the single missing value in the Summary sheet. Net income equals Revenue times Gross margin, minus Operating expenses, minus taxes. Taxes equal max(0, EBIT times Tax rate). Return the final numeric value in Summary!B10.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "calibration_easy_01/environment/input.xlsx",
+    "golden_response_path": "calibration_easy_01/solution/reference.xlsx",
+    "answer_position": "'Summary'!B10:B10",
+    "family": "calibration_easy",
+    "seed": 20260523,
+    "difficulty": {
+      "mode": "easy",
+      "num_sheets": 1,
+      "answer_cells": 1,
+      "dependency_depth": 3,
+      "error_types": []
+    }
+  },
+  {
+    "id": "calibration_easy_02",
+    "instruction": "Complete the single missing value in the Summary sheet. Net income equals Revenue times Gross margin, minus Operating expenses, minus taxes. Taxes equal max(0, EBIT times Tax rate). Return the final numeric value in Summary!B10.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "calibration_easy_02/environment/input.xlsx",
+    "golden_response_path": "calibration_easy_02/solution/reference.xlsx",
+    "answer_position": "'Summary'!B10:B10",
+    "family": "calibration_easy",
+    "seed": 20270496,
+    "difficulty": {
+      "mode": "easy",
+      "num_sheets": 1,
+      "answer_cells": 1,
+      "dependency_depth": 3,
+      "error_types": []
+    }
+  },
+  {
+    "id": "calibration_easy_03",
+    "instruction": "Complete the single missing value in the Summary sheet. Net income equals Revenue times Gross margin, minus Operating expenses, minus taxes. Taxes equal max(0, EBIT times Tax rate). Return the final numeric value in Summary!B10.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "calibration_easy_03/environment/input.xlsx",
+    "golden_response_path": "calibration_easy_03/solution/reference.xlsx",
+    "answer_position": "'Summary'!B10:B10",
+    "family": "calibration_easy",
+    "seed": 20280469,
+    "difficulty": {
+      "mode": "easy",
+      "num_sheets": 1,
+      "answer_cells": 1,
+      "dependency_depth": 3,
+      "error_types": []
+    }
+  },
+  {
+    "id": "calibration_easy_04",
+    "instruction": "Complete the single missing value in the Summary sheet. Net income equals Revenue times Gross margin, minus Operating expenses, minus taxes. Taxes equal max(0, EBIT times Tax rate). Return the final numeric value in Summary!B10.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "calibration_easy_04/environment/input.xlsx",
+    "golden_response_path": "calibration_easy_04/solution/reference.xlsx",
+    "answer_position": "'Summary'!B10:B10",
+    "family": "calibration_easy",
+    "seed": 20290442,
+    "difficulty": {
+      "mode": "easy",
+      "num_sheets": 1,
+      "answer_cells": 1,
+      "dependency_depth": 3,
+      "error_types": []
+    }
+  },
+  {
+    "id": "calibration_easy_05",
+    "instruction": "Complete the single missing value in the Summary sheet. Net income equals Revenue times Gross margin, minus Operating expenses, minus taxes. Taxes equal max(0, EBIT times Tax rate). Return the final numeric value in Summary!B10.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "calibration_easy_05/environment/input.xlsx",
+    "golden_response_path": "calibration_easy_05/solution/reference.xlsx",
+    "answer_position": "'Summary'!B10:B10",
+    "family": "calibration_easy",
+    "seed": 20300415,
+    "difficulty": {
+      "mode": "easy",
+      "num_sheets": 1,
+      "answer_cells": 1,
+      "dependency_depth": 3,
+      "error_types": []
+    }
+  }
+]

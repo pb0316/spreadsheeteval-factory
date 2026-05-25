@@ -1,0 +1,10 @@
+Skipping image OS validation for hb__spreadsheeteval-financial_modeling_03: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-debugging_02: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-financial_modeling_05: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-financial_modeling_02: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-financial_modeling_04: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-debugging_03: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-financial_modeling_01: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-debugging_05: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-debugging_01: docker inspect returned 1
+Skipping image OS validation for hb__spreadsheeteval-debugging_04: docker inspect returned 1

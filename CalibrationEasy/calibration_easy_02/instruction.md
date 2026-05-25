@@ -1,0 +1,1 @@
+Complete the single missing value in the Summary sheet. Net income equals Revenue times Gross margin, minus Operating expenses, minus taxes. Taxes equal max(0, EBIT times Tax rate). Return the final numeric value in Summary!B10.

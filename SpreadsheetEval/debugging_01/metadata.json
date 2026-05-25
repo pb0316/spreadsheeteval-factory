@@ -1,0 +1,19 @@
+{
+  "id": "debugging_01",
+  "family": "debug_rollforward_audit",
+  "kind": "Debugging",
+  "instruction": "Audit and repair the workbook. The file contains several realistic spreadsheet defects: omitted subtotal rows, wrong period denominators, regional unit/FX/rebate mistakes, sign errors in a deferred-revenue rollforward, and status cells that should reflect the repaired model. Fix the workbook so all audited output cells are correct. Do not create a new workbook or remove existing sheets.",
+  "answer_position": "'Revenue Audit'!B4:I14,'Cash Rollforward'!B4:I6,'Checklist'!B4:B7",
+  "difficulty": {
+    "num_products": 7,
+    "num_regions": 4,
+    "error_types": [
+      "range_omission",
+      "period_shift",
+      "unit_fx_rebate",
+      "rollforward_sign",
+      "checklist_status"
+    ]
+  },
+  "seed": 20310388
+}

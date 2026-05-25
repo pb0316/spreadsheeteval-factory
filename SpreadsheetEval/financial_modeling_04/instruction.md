@@ -1,0 +1,3 @@
+Complete the financial model using the provided assumptions. Preserve the workbook structure. The model intentionally mixes local operating drivers, FX translation, percentage assumptions, working-capital sign conventions, and DCF valuation. Fill all blank or incorrect cells in Revenue, Operations, and Valuation so that the workbook is internally consistent. Do not add new sheets.
+
+Business rules: revenue is units times price net of returns, translated by FX into USD millions; SG&A, capex, NWC, and D&A are percentages of revenue; increases in NWC are cash outflows; terminal value uses Gordon growth; equity value equals enterprise value less net debt.

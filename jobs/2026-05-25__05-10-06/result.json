@@ -1,0 +1,48 @@
+{
+    "id": "7ab1f369-0a39-4e1d-b9b7-21d841613269",
+    "started_at": "2026-05-25T05:10:06.450109",
+    "updated_at": "2026-05-25T05:14:29.443605",
+    "finished_at": "2026-05-25T05:14:29.443605",
+    "n_total_trials": 10,
+    "stats": {
+        "n_completed_trials": 10,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__SpreadsheetEval": {
+                "n_trials": 10,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "financial_modeling_03__NgJrXsR",
+                            "debugging_02__stE6gxH",
+                            "financial_modeling_05__QjKPBWj",
+                            "financial_modeling_02__JMcoLNc",
+                            "financial_modeling_04__KR8PJyC",
+                            "debugging_03__ApMZzku",
+                            "financial_modeling_01__aW4y49p",
+                            "debugging_05__5j2ZyMw",
+                            "debugging_01__ZJEY2aH",
+                            "debugging_04__GvvEycw"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/tests/verifier.py", line 178, in <module>
+    raise SystemExit(main())
+  File "/tests/verifier.py", line 153, in main
+    input_path = first_existing(
+  File "/tests/verifier.py", line 13, in first_existing
+    raise FileNotFoundError(f"None of the expected paths exists: {joined}")
+FileNotFoundError: None of the expected paths exists: /app/environment/input.xlsx, /app/input.xlsx, /app/input.xlsx
+0

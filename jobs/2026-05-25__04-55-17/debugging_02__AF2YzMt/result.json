@@ -1,0 +1,106 @@
+{
+    "id": "95067ae7-4ff7-44ff-bbcc-6f3429376029",
+    "task_name": "spreadsheeteval/debugging_02",
+    "trial_name": "debugging_02__AF2YzMt",
+    "trial_uri": "file:///home/azureuser/spreadsheetbench-harbor-work/project/spreadsheeteval-factory/jobs/2026-05-25__04-55-17/debugging_02__AF2YzMt",
+    "task_id": {
+        "path": "SpreadsheetEval/debugging_02"
+    },
+    "source": "SpreadsheetEval",
+    "task_checksum": "139400c29eabb26c99b4dac38c30be41b32ec755dac087d3d793a3cf9250b327",
+    "config": {
+        "task": {
+            "path": "SpreadsheetEval/debugging_02",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": "SpreadsheetEval"
+        },
+        "trial_name": "debugging_02__AF2YzMt",
+        "trials_dir": "jobs/2026-05-25__04-55-17",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {},
+            "env": {},
+            "mcp_servers": []
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "env": {},
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "env": {},
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "job_id": "1dbb7494-4d24-487b-b197-884b2f44004c"
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-05-25T04:55:39.963854Z",
+    "finished_at": "2026-05-25T04:55:55.416226Z",
+    "environment_setup": {
+        "started_at": "2026-05-25T04:55:39.967070Z",
+        "finished_at": "2026-05-25T04:55:42.233752Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-05-25T04:55:42.233806Z",
+        "finished_at": "2026-05-25T04:55:42.233888Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-05-25T04:55:42.234001Z",
+        "finished_at": "2026-05-25T04:55:42.832607Z"
+    },
+    "verifier": {
+        "started_at": "2026-05-25T04:55:43.506366Z",
+        "finished_at": "2026-05-25T04:55:44.415583Z"
+    },
+    "step_results": null
+}

@@ -1,0 +1,41 @@
+{
+  "model": "gpt-5.4",
+  "overall_pass_at_1": 1.0,
+  "results": [
+    {
+      "id": "calibration_easy_01",
+      "passed": true,
+      "num_answers": 1,
+      "raw_response": "{\"'Summary'!B10\":357.045}",
+      "failures": []
+    },
+    {
+      "id": "calibration_easy_02",
+      "passed": true,
+      "num_answers": 1,
+      "raw_response": "{\"'Summary'!B10\": 371.456}",
+      "failures": []
+    },
+    {
+      "id": "calibration_easy_03",
+      "passed": true,
+      "num_answers": 1,
+      "raw_response": "{\"'Summary'!B10\": 59.7618}",
+      "failures": []
+    },
+    {
+      "id": "calibration_easy_04",
+      "passed": true,
+      "num_answers": 1,
+      "raw_response": "{\"'Summary'!B10\":444.1824}",
+      "failures": []
+    },
+    {
+      "id": "calibration_easy_05",
+      "passed": true,
+      "num_answers": 1,
+      "raw_response": "{\"'Summary'!B10\":418.1216}",
+      "failures": []
+    }
+  ]
+}

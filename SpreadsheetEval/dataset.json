@@ -1,0 +1,187 @@
+[
+  {
+    "id": "financial_modeling_01",
+    "instruction": "Complete the financial model using the provided assumptions. Preserve the workbook structure. The model intentionally mixes local operating drivers, FX translation, percentage assumptions, working-capital sign conventions, and DCF valuation. Fill all blank or incorrect cells in Revenue, Operations, and Valuation so that the workbook is internally consistent. Do not add new sheets.\n\nBusiness rules: revenue is units times price net of returns, translated by FX into USD millions; SG&A, capex, NWC, and D&A are percentages of revenue; increases in NWC are cash outflows; terminal value uses Gordon growth; equity value equals enterprise value less net debt.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "financial_modeling_01/environment/input.xlsx",
+    "golden_response_path": "financial_modeling_01/solution/reference.xlsx",
+    "answer_position": "'Revenue'!B4:G10,'Operations'!B4:G12,'Valuation'!B4:H16",
+    "family": "financial_fx_dcf",
+    "seed": 20260523,
+    "difficulty": {
+      "num_segments": 6,
+      "num_periods": 6,
+      "dependency_depth": 8,
+      "unit_mix": true
+    }
+  },
+  {
+    "id": "financial_modeling_02",
+    "instruction": "Complete the financial model using the provided assumptions. Preserve the workbook structure. The model intentionally mixes local operating drivers, FX translation, percentage assumptions, working-capital sign conventions, and DCF valuation. Fill all blank or incorrect cells in Revenue, Operations, and Valuation so that the workbook is internally consistent. Do not add new sheets.\n\nBusiness rules: revenue is units times price net of returns, translated by FX into USD millions; SG&A, capex, NWC, and D&A are percentages of revenue; increases in NWC are cash outflows; terminal value uses Gordon growth; equity value equals enterprise value less net debt.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "financial_modeling_02/environment/input.xlsx",
+    "golden_response_path": "financial_modeling_02/solution/reference.xlsx",
+    "answer_position": "'Revenue'!B4:G10,'Operations'!B4:G12,'Valuation'!B4:H16",
+    "family": "financial_fx_dcf",
+    "seed": 20270496,
+    "difficulty": {
+      "num_segments": 6,
+      "num_periods": 6,
+      "dependency_depth": 8,
+      "unit_mix": true
+    }
+  },
+  {
+    "id": "financial_modeling_03",
+    "instruction": "Complete the financial model using the provided assumptions. Preserve the workbook structure. The model intentionally mixes local operating drivers, FX translation, percentage assumptions, working-capital sign conventions, and DCF valuation. Fill all blank or incorrect cells in Revenue, Operations, and Valuation so that the workbook is internally consistent. Do not add new sheets.\n\nBusiness rules: revenue is units times price net of returns, translated by FX into USD millions; SG&A, capex, NWC, and D&A are percentages of revenue; increases in NWC are cash outflows; terminal value uses Gordon growth; equity value equals enterprise value less net debt.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "financial_modeling_03/environment/input.xlsx",
+    "golden_response_path": "financial_modeling_03/solution/reference.xlsx",
+    "answer_position": "'Revenue'!B4:G9,'Operations'!B4:G12,'Valuation'!B4:H16",
+    "family": "financial_fx_dcf",
+    "seed": 20280469,
+    "difficulty": {
+      "num_segments": 5,
+      "num_periods": 6,
+      "dependency_depth": 8,
+      "unit_mix": true
+    }
+  },
+  {
+    "id": "financial_modeling_04",
+    "instruction": "Complete the financial model using the provided assumptions. Preserve the workbook structure. The model intentionally mixes local operating drivers, FX translation, percentage assumptions, working-capital sign conventions, and DCF valuation. Fill all blank or incorrect cells in Revenue, Operations, and Valuation so that the workbook is internally consistent. Do not add new sheets.\n\nBusiness rules: revenue is units times price net of returns, translated by FX into USD millions; SG&A, capex, NWC, and D&A are percentages of revenue; increases in NWC are cash outflows; terminal value uses Gordon growth; equity value equals enterprise value less net debt.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "financial_modeling_04/environment/input.xlsx",
+    "golden_response_path": "financial_modeling_04/solution/reference.xlsx",
+    "answer_position": "'Revenue'!B4:G9,'Operations'!B4:G12,'Valuation'!B4:H16",
+    "family": "financial_fx_dcf",
+    "seed": 20290442,
+    "difficulty": {
+      "num_segments": 5,
+      "num_periods": 6,
+      "dependency_depth": 8,
+      "unit_mix": true
+    }
+  },
+  {
+    "id": "financial_modeling_05",
+    "instruction": "Complete the financial model using the provided assumptions. Preserve the workbook structure. The model intentionally mixes local operating drivers, FX translation, percentage assumptions, working-capital sign conventions, and DCF valuation. Fill all blank or incorrect cells in Revenue, Operations, and Valuation so that the workbook is internally consistent. Do not add new sheets.\n\nBusiness rules: revenue is units times price net of returns, translated by FX into USD millions; SG&A, capex, NWC, and D&A are percentages of revenue; increases in NWC are cash outflows; terminal value uses Gordon growth; equity value equals enterprise value less net debt.",
+    "instruction_type": "Financial Modeling",
+    "spreadsheet_path": "financial_modeling_05/environment/input.xlsx",
+    "golden_response_path": "financial_modeling_05/solution/reference.xlsx",
+    "answer_position": "'Revenue'!B4:G10,'Operations'!B4:G12,'Valuation'!B4:H16",
+    "family": "financial_fx_dcf",
+    "seed": 20300415,
+    "difficulty": {
+      "num_segments": 6,
+      "num_periods": 6,
+      "dependency_depth": 8,
+      "unit_mix": true
+    }
+  },
+  {
+    "id": "debugging_01",
+    "instruction": "Audit and repair the workbook. The file contains several realistic spreadsheet defects: omitted subtotal rows, wrong period denominators, regional unit/FX/rebate mistakes, sign errors in a deferred-revenue rollforward, and status cells that should reflect the repaired model. Fix the workbook so all audited output cells are correct. Do not create a new workbook or remove existing sheets.",
+    "instruction_type": "Debugging",
+    "spreadsheet_path": "debugging_01/environment/input.xlsx",
+    "golden_response_path": "debugging_01/solution/reference.xlsx",
+    "answer_position": "'Revenue Audit'!B4:I14,'Cash Rollforward'!B4:I6,'Checklist'!B4:B7",
+    "family": "debug_rollforward_audit",
+    "seed": 20310388,
+    "difficulty": {
+      "num_products": 7,
+      "num_regions": 4,
+      "error_types": [
+        "range_omission",
+        "period_shift",
+        "unit_fx_rebate",
+        "rollforward_sign",
+        "checklist_status"
+      ]
+    }
+  },
+  {
+    "id": "debugging_02",
+    "instruction": "Audit and repair the workbook. The file contains several realistic spreadsheet defects: omitted subtotal rows, wrong period denominators, regional unit/FX/rebate mistakes, sign errors in a deferred-revenue rollforward, and status cells that should reflect the repaired model. Fix the workbook so all audited output cells are correct. Do not create a new workbook or remove existing sheets.",
+    "instruction_type": "Debugging",
+    "spreadsheet_path": "debugging_02/environment/input.xlsx",
+    "golden_response_path": "debugging_02/solution/reference.xlsx",
+    "answer_position": "'Revenue Audit'!B4:I12,'Cash Rollforward'!B4:I6,'Checklist'!B4:B7",
+    "family": "debug_rollforward_audit",
+    "seed": 20320361,
+    "difficulty": {
+      "num_products": 5,
+      "num_regions": 3,
+      "error_types": [
+        "range_omission",
+        "period_shift",
+        "unit_fx_rebate",
+        "rollforward_sign",
+        "checklist_status"
+      ]
+    }
+  },
+  {
+    "id": "debugging_03",
+    "instruction": "Audit and repair the workbook. The file contains several realistic spreadsheet defects: omitted subtotal rows, wrong period denominators, regional unit/FX/rebate mistakes, sign errors in a deferred-revenue rollforward, and status cells that should reflect the repaired model. Fix the workbook so all audited output cells are correct. Do not create a new workbook or remove existing sheets.",
+    "instruction_type": "Debugging",
+    "spreadsheet_path": "debugging_03/environment/input.xlsx",
+    "golden_response_path": "debugging_03/solution/reference.xlsx",
+    "answer_position": "'Revenue Audit'!B4:I14,'Cash Rollforward'!B4:I6,'Checklist'!B4:B7",
+    "family": "debug_rollforward_audit",
+    "seed": 20330334,
+    "difficulty": {
+      "num_products": 7,
+      "num_regions": 4,
+      "error_types": [
+        "range_omission",
+        "period_shift",
+        "unit_fx_rebate",
+        "rollforward_sign",
+        "checklist_status"
+      ]
+    }
+  },
+  {
+    "id": "debugging_04",
+    "instruction": "Audit and repair the workbook. The file contains several realistic spreadsheet defects: omitted subtotal rows, wrong period denominators, regional unit/FX/rebate mistakes, sign errors in a deferred-revenue rollforward, and status cells that should reflect the repaired model. Fix the workbook so all audited output cells are correct. Do not create a new workbook or remove existing sheets.",
+    "instruction_type": "Debugging",
+    "spreadsheet_path": "debugging_04/environment/input.xlsx",
+    "golden_response_path": "debugging_04/solution/reference.xlsx",
+    "answer_position": "'Revenue Audit'!B4:I13,'Cash Rollforward'!B4:I6,'Checklist'!B4:B7",
+    "family": "debug_rollforward_audit",
+    "seed": 20340307,
+    "difficulty": {
+      "num_products": 6,
+      "num_regions": 3,
+      "error_types": [
+        "range_omission",
+        "period_shift",
+        "unit_fx_rebate",
+        "rollforward_sign",
+        "checklist_status"
+      ]
+    }
+  },
+  {
+    "id": "debugging_05",
+    "instruction": "Audit and repair the workbook. The file contains several realistic spreadsheet defects: omitted subtotal rows, wrong period denominators, regional unit/FX/rebate mistakes, sign errors in a deferred-revenue rollforward, and status cells that should reflect the repaired model. Fix the workbook so all audited output cells are correct. Do not create a new workbook or remove existing sheets.",
+    "instruction_type": "Debugging",
+    "spreadsheet_path": "debugging_05/environment/input.xlsx",
+    "golden_response_path": "debugging_05/solution/reference.xlsx",
+    "answer_position": "'Revenue Audit'!B4:I12,'Cash Rollforward'!B4:I6,'Checklist'!B4:B7",
+    "family": "debug_rollforward_audit",
+    "seed": 20350280,
+    "difficulty": {
+      "num_products": 5,
+      "num_regions": 4,
+      "error_types": [
+        "range_omission",
+        "period_shift",
+        "unit_fx_rebate",
+        "rollforward_sign",
+        "checklist_status"
+      ]
+    }
+  }
+]

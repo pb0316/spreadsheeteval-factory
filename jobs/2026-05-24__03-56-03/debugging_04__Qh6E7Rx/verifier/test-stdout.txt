@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tests/verifier.py", line 156, in <module>
+    raise SystemExit(main())
+  File "/tests/verifier.py", line 136, in main
+    meta = json.loads((args.task_dir / 'metadata.json').read_text())
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/app/metadata.json'
+0

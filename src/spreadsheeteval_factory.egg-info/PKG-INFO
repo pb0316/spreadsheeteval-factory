@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: spreadsheeteval-factory
+Version: 0.1.0
+Summary: Automatic SpreadsheetBench-v2 style task factory with deterministic oracles and Harbor-compatible output.
+Requires-Python: >=3.11
+Requires-Dist: openpyxl>=3.1.5
+Requires-Dist: openai>=2.38.0
+Requires-Dist: tomli-w>=1.2.0
+Requires-Dist: pydantic>=2.13
+Requires-Dist: rich>=15.0

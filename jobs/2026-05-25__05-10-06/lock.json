@@ -1,0 +1,367 @@
+{
+    "schema_version": 1,
+    "created_at": "2026-05-25T05:10:06.562054Z",
+    "harbor": {
+        "version": "0.8.0",
+        "git_commit_hash": "6a7b64fd82610e9e2cecaeea3212f14b5f5066d6",
+        "is_editable": true
+    },
+    "invocation": [
+        "/anaconda/envs/harbor-py312/bin/harbor",
+        "run",
+        "-p",
+        "SpreadsheetEval",
+        "-a",
+        "oracle",
+        "-n",
+        "1",
+        "-y",
+        "--force-build"
+    ],
+    "n_concurrent_trials": 1,
+    "retry": {
+        "max_retries": 0,
+        "exclude_exceptions": [
+            "AgentTimeoutError",
+            "VerifierTimeoutError",
+            "RewardFileEmptyError",
+            "RewardFileNotFoundError",
+            "VerifierOutputParseError"
+        ],
+        "wait_multiplier": 1.0,
+        "min_wait_sec": 1.0,
+        "max_wait_sec": 60.0
+    },
+    "trials": [
+        {
+            "task": {
+                "name": "financial_modeling_03",
+                "type": "local",
+                "digest": "sha256:f64aad4ec8810db177f2e7d3634c76319b16e179ce322617ac6e70edd8843de6",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/financial_modeling_03"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "debugging_02",
+                "type": "local",
+                "digest": "sha256:0c7f4730665a34582c030ca408c66150b80af302b020e3899e531deb3e004be0",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/debugging_02"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "financial_modeling_05",
+                "type": "local",
+                "digest": "sha256:79bd4ed0e44692a323f681080cc1124e3be7527434356bef54d7b763b745f423",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/financial_modeling_05"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "financial_modeling_02",
+                "type": "local",
+                "digest": "sha256:01b06a9e1da3afc03332b0f50badd28d354c48867232e4c04556c5a4c74d343b",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/financial_modeling_02"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "financial_modeling_04",
+                "type": "local",
+                "digest": "sha256:1bbea1570920d870e91f6a53d1432faa75b2fc2efd892c8a6bf1974597441a63",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/financial_modeling_04"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "debugging_03",
+                "type": "local",
+                "digest": "sha256:61aa13b1a621f2ca129df5df804963197a9e5f1ec28e7cc271f2062aca43ea67",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/debugging_03"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "financial_modeling_01",
+                "type": "local",
+                "digest": "sha256:555400af864bb7de93c8bfe98702c753319d96b1940c15983a5bcac88b785669",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/financial_modeling_01"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "debugging_05",
+                "type": "local",
+                "digest": "sha256:3c5497f9816357c0464b3d8e1a49ef7325498fedd8020576a289eb81004640f9",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/debugging_05"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "debugging_01",
+                "type": "local",
+                "digest": "sha256:905fce4d26faecb89c4629e94ebcec1f5950cc4fd1181eabbc4160b0c216eb14",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/debugging_01"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        },
+        {
+            "task": {
+                "name": "debugging_04",
+                "type": "local",
+                "digest": "sha256:b074b6f93983e8fe980e3993e2f1a5e8018d61c6a654db5c82edf16c93579633",
+                "source": "SpreadsheetEval",
+                "path": "SpreadsheetEval/debugging_04"
+            },
+            "timeout_multiplier": 1.0,
+            "agent": {
+                "name": "oracle",
+                "skills": [],
+                "kwargs": {},
+                "env": {},
+                "mcp_servers": []
+            },
+            "skills": [],
+            "environment": {
+                "type": "docker",
+                "force_build": true,
+                "delete": true,
+                "cpu_enforcement_policy": "auto",
+                "memory_enforcement_policy": "auto",
+                "suppress_override_warnings": false,
+                "extra_docker_compose": [],
+                "env": {},
+                "kwargs": {}
+            },
+            "verifier": {
+                "env": {},
+                "disable": false
+            }
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+[project]
+name = "spreadsheeteval-factory"
+version = "0.1.0"
+description = "Automatic SpreadsheetBench-v2 style task factory with deterministic oracles and Harbor-compatible output."
+requires-python = ">=3.11"
+dependencies = ["openpyxl>=3.1.5", "openai>=2.38.0", "tomli-w>=1.2.0", "pydantic>=2.13", "rich>=15.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
